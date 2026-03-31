@@ -1,0 +1,301 @@
+.root {
+    -fx-font-family: "Segoe UI";
+}
+
+/* Top bar */
+.top-bar {
+    -fx-background-color: #111827;
+    -fx-border-color: #1f2937;
+    -fx-border-width: 0 0 1 0;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: linear-gradient(to bottom, #0b1220, #111827);
+    -fx-padding: 20;
+    -fx-spacing: 15;
+}
+
+.sidebar-btn {
+    -fx-background-color: #1e293b;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 14;
+    -fx-cursor: hand;
+    -fx-pref-height: 44;
+}
+
+.sidebar-btn:hover {
+    -fx-background-color: linear-gradient(to right, #2563eb, #7c3aed);
+}
+
+/* Buttons */
+.primary-btn {
+    -fx-background-color: linear-gradient(to right, #2563eb, #7c3aed);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 16;
+    -fx-cursor: hand;
+    -fx-padding: 12 22 12 22;
+    -fx-font-size: 15px;
+}
+
+.primary-btn:hover {
+    -fx-opacity: 0.92;
+}
+
+.danger-btn {
+    -fx-background-color: #ef4444;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+    -fx-padding: 10 18 10 18;
+}
+
+.danger-btn:hover {
+    -fx-background-color: #dc2626;
+}
+
+/* Dark text fields */
+.dark-field {
+    -fx-background-color: #0f172a;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #94a3b8;
+    -fx-border-color: #334155;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+    -fx-padding: 12 14 12 14;
+    -fx-font-size: 14px;
+}
+
+.dark-field:focused {
+    -fx-border-color: #6366f1;
+}
+
+/* TextArea full fix */
+.text-area.dark-field {
+    -fx-background-color: #0f172a;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #94a3b8;
+    -fx-border-color: #334155;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+    -fx-padding: 10;
+}
+
+.text-area.dark-field .content {
+    -fx-background-color: #0f172a;
+    -fx-background-radius: 12;
+}
+
+.text-area.dark-field:focused {
+    -fx-border-color: #6366f1;
+}
+
+/* Scrollbar for TextArea */
+.text-area .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8;
+}
+
+.text-area .scroll-bar .thumb {
+    -fx-background-color: #475569;
+    -fx-background-radius: 8;
+}
+
+.text-area .scroll-bar .thumb:hover {
+    -fx-background-color: #64748b;
+}
+
+.text-area .scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+.text-area .increment-button,
+.text-area .decrement-button {
+    -fx-padding: 0;
+    -fx-opacity: 0;
+}
+
+/* Dark combo box */
+.dark-combo {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #334155;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+    -fx-padding: 4 8 4 8;
+    -fx-font-size: 14px;
+}
+
+.dark-combo:focused {
+    -fx-border-color: #6366f1;
+}
+
+.dark-combo .list-cell {
+    -fx-background-color: #0f172a;
+    -fx-text-fill: white;
+}
+
+.dark-combo .arrow-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0 14 14 0;
+}
+
+.dark-combo .arrow {
+    -fx-background-color: white;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #334155;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: #0f172a;
+    -fx-text-fill: white;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #1e293b;
+}
+
+/* Dark table */
+.dark-table {
+    -fx-background-color: #1f2937;
+    -fx-control-inner-background: #1f2937;
+    -fx-border-color: #334155;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 16;
+    -fx-background-radius: 16;
+    -fx-padding: 0;
+    -fx-table-cell-border-color: #334155;
+}
+
+.dark-table .column-header-background {
+    -fx-background-color: #0f172a;
+    -fx-background-radius: 16 16 0 0;
+}
+
+.dark-table .column-header,
+.dark-table .filler {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #334155;
+}
+
+.dark-table .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.dark-table .table-row-cell {
+    -fx-background-color: #1f2937;
+    -fx-text-fill: white;
+}
+
+.dark-table .table-row-cell:filled:selected {
+    -fx-background-color: #334155;
+}
+
+.dark-table .table-cell {
+    -fx-text-fill: white;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.dark-table .placeholder .label {
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 14px;
+}
+
+/* Titles */
+.page-title {
+    -fx-text-fill: white;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+.section-title {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.subtle-label {
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 14px;
+}
+
+/* Separator */
+.separator .line {
+    -fx-border-color: #475569;
+    -fx-border-width: 1;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #475569;
+    -fx-background-radius: 8;
+}
+
+/* =========================
+   DARK DATE PICKER FIX
+   ========================= */
+
+.date-picker {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #334155;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+    -fx-padding: 4 8 4 8;
+}
+
+.date-picker .text-field {
+    -fx-background-color: #0f172a;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #94a3b8;
+    -fx-background-radius: 14 0 0 14;
+}
+
+.date-picker .arrow-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0 14 14 0;
+}
+
+.date-picker .arrow {
+    -fx-background-color: white;
+}
+
+/* Popup calendar */
+.date-picker-popup {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #334155;
+}
+
+.date-picker-popup .month-year-pane {
+    -fx-background-color: #1e293b;
+}
+
+.date-picker-popup .label {
+    -fx-text-fill: white;
+}
+
+.date-picker-popup .day-cell {
+    -fx-background-color: #0f172a;
+    -fx-text-fill: white;
+}
+
+.date-picker-popup .day-cell:hover {
+    -fx-background-color: #1e293b;
+}
+
+.date-picker-popup .day-cell:selected {
+    -fx-background-color: #6366f1;
+}
